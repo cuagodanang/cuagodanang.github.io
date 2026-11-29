@@ -17,6 +17,9 @@ window.CATS = {
 
 window.PROJECTS = [
   // ── Cửa gỗ — ảnh thi công thực tế (album Google Photos "CỬA GỖ") ──
+  { id: 'cua-teak-chi-noi-khac-van', name: 'Cửa gỗ Teak chỉ nổi khắc vân sóng', cat: 'cua-go', loc: 'Đà Nẵng', year: 2026, img: T + 'teak-chi-noi-1.jpg', focus: '60% 50%',
+    gallery: [T + 'teak-chi-noi-1.jpg', T + 'teak-chi-noi-2.jpg', T + 'teak-chi-noi-3.jpg', T + 'teak-chi-noi-4.jpg'],
+    scope: 'Cửa chính một cánh khổ lớn gỗ Teak, chỉ nổi xếp nhiều lớp thành khung chữ L lệch tâm, mảng điểm nhấn khắc vân sóng nhiều hướng, giữ nguyên vân và mắt gỗ tự nhiên, sơn bóng mờ' },
   { id: 'cua-cau-thang-teak-anh-hung', name: 'Cửa và cầu thang gỗ Teak nhà anh Hưng', cat: 'cua-go', loc: 'Hoà Xuân, Đà Nẵng', year: 2026, img: T + 'teak-anh-hung-2.jpg', focus: '40% 50%',
     gallery: [T + 'teak-anh-hung-2.jpg', T + 'teak-anh-hung-1.jpg', T + 'teak-anh-hung-3.jpg', T + 'teak-anh-hung-6.jpg', T + 'teak-anh-hung-4.jpg', T + 'teak-anh-hung-5.jpg'],
     scope: 'Cửa chính xoay trục gỗ Teak soi rãnh, ô kính cố định khung gỗ, khoá điện tử Philips; cầu thang và tay vịn gỗ Teak, lan can sắt sơn đen', featured: true },
