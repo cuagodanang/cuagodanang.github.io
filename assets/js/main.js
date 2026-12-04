@@ -46,7 +46,7 @@
     toggle.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
   });
 
-  const hasHero = !!document.querySelector('.hero');
+  const hasHero = !!document.querySelector('.hero:not(.hero--video)');   // hero video nền sáng: giữ chữ đầu trang màu tối
   let lastY = 0;
   function onScroll() {
     const y = window.scrollY;
@@ -101,6 +101,27 @@
     const vo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { loadVid(e.target); vo.unobserve(e.target); } }), { rootMargin: '300px 0px' });
     lazyVids.forEach(v => vo.observe(v));
   } else lazyVids.forEach(loadVid);
+
+  /* ── Hero video: bản dọc cho màn hình đứng, bản ngang cho màn hình nằm ── */
+  const hv = document.querySelector('.hero__video');
+  if (hv) {
+    const chon = () => {
+      const doc = window.innerWidth / window.innerHeight < 1;
+      const src = doc ? hv.dataset.doc : hv.dataset.ngang;
+      if (hv.dataset.dang === src) return;
+      hv.dataset.dang = src;
+      hv.poster = doc ? hv.dataset.posterDoc : hv.dataset.posterNgang;
+      hv.src = src;
+      hv.play().catch(() => {});
+    };
+    chon();
+    let hen;
+    window.addEventListener('resize', () => { clearTimeout(hen); hen = setTimeout(chon, 250); });
+    // Phát hết thì quay lại giây 3,2 (lúc mọi cửa đã hiện và đang đóng) để lặp liền mạch, không chạy lại phần mở đầu
+    hv.addEventListener('ended', () => { hv.currentTime = 3.2; hv.play().catch(() => {}); });
+    // Người dùng chọn giảm chuyển động: dừng ở khung hình đầy đủ
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { hv.removeAttribute('autoplay'); hv.pause(); }
+  }
 
   /* ── Hero trình chiếu ────────────────────────── */
   const slides = document.querySelectorAll('.hero__media img');
