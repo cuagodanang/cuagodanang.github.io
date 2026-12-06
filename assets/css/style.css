@@ -484,6 +484,38 @@ main figure.card { border-radius: 0; overflow: visible; transform: none; } /* ch
 .lb-cua__ghi { font-size: 14px; margin: 16px 0 0; max-width: 72ch; }
 .lb-cua__ghi strong { font-weight: 500; color: var(--muc-tau); }
 @media (max-width: 600px) { .lb-doc { grid-template-columns: minmax(0, 1fr) 180px; gap: 10px; } .lb-ruler--doc { height: 440px; } .lb-cua { padding: 8px; } }
+/* Trang Thước Lỗ Ban: chọn 1 trong 3 loại thước */
+.lb-chon { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.lb-chon button { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; text-align: left; padding: 18px 20px; border: 1px solid var(--xam-15); border-radius: 10px; background: #FBF8F2; color: var(--muc-tau); cursor: pointer; transition: border-color .2s, background .2s; }
+.lb-chon button:hover { border-color: var(--muc-tau); }
+.lb-chon button[aria-pressed="true"] { border-color: var(--dat-nung); background: var(--cam-15); box-shadow: inset 0 0 0 1px var(--dat-nung); }
+.lb-chon__so { font-size: clamp(28px, 3vw, 40px); font-weight: 300; letter-spacing: -0.02em; line-height: 1.05; }
+.lb-chon__so small { font-size: .45em; margin-left: 3px; color: var(--dat-nung); }
+.lb-chon__ten { font-weight: 500; font-size: 16px; }
+.lb-chon__dung { font-size: 14px; color: var(--xam-70); }
+.lb-dang { margin: 0; font-size: 16px; }
+.lb-dang strong { font-weight: 500; }
+.lb-loai { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gutter); margin-top: 32px; }
+.lb-loai h3 { font-size: 20px; font-weight: 500; margin: 0 0 10px; }
+.lb-loai p { margin: 0; font-size: 16px; }
+.lb-loai strong { font-weight: 500; color: var(--muc-tau); }
+.lb-phu { margin-top: clamp(24px, 3vw, 36px); display: grid; gap: 20px; }
+.lb-phu__tieu-de { margin: 0 0 -4px; color: var(--xam-70); }
+.lb-phu__dau { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; margin-bottom: 8px; }
+.lb-phu__ten { padding: 0; background: none; border: 0; font: inherit; font-size: 15px; color: var(--muc-tau); cursor: pointer; text-align: left; }
+.lb-phu__ten strong { font-weight: 500; border-bottom: 1px solid transparent; }
+.lb-phu__ten:hover strong { border-bottom-color: var(--dat-nung); }
+.lb-phu__kq { font-size: 17px; color: var(--xam-70); }
+.lb-phu__mot.is-tot .lb-phu__kq { color: var(--muc-tau); }
+.lb-phu__mot.is-tot .lb-tag { background: var(--dat-nung); color: var(--giay-moc); }
+/* thước phụ nhạt hơn thước chính, rõ lại khi rê chuột / kéo / chọn */
+.lb-phu__mot { opacity: .5; transition: opacity .25s; }
+.lb-phu__mot:hover, .lb-phu__mot:focus-within { opacity: 1; }
+.lb-ruler--phu { height: 100px; border-color: var(--xam-40); }
+.lb-phu__ten { font-size: 14px; }
+.lb-phu__kq { font-size: 15px; }
+@media (hover: none) { .lb-phu__mot { opacity: .6; } }
+@media (max-width: 760px) { .lb-chon, .lb-loai { grid-template-columns: 1fr; } .lb-chon button { padding: 14px 16px; } }
 
 /* ── Phụ kiện cửa: thẻ hãng ───────────────────── */
 .brand-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gutter); }

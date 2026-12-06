@@ -6,6 +6,7 @@
 
   const NAV = [
     ['cua-chinh.html', 'Cửa chính'],
+    ['thuoc-lo-ban.html', 'Thước Lỗ Ban'],
     ['du-an.html', 'Dự án'],
     ['nha-cung-cap.html', 'Nhà cung cấp'],
     ['tin-tuc.html', 'Tin tức'],
