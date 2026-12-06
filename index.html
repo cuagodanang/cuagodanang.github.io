@@ -31,6 +31,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" as="image" href="assets/img/trang-chu/6-loai-cua-doc.jpg" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/trang-chu/6-loai-cua-ngang.jpg" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -42,7 +44,7 @@
   <!-- HERO: video "6 loại cửa" (bản dọc cho điện thoại, bản ngang cho máy tính — main.js chọn theo khung màn hình) -->
   <section class="hero hero--video">
     <div class="hero__video-wrap">
-      <video class="hero__video" muted playsinline autoplay preload="auto"
+      <video class="hero__video" muted playsinline autoplay preload="none" poster="assets/img/trang-chu/6-loai-cua-doc.jpg"
         data-doc="assets/video/trang-chu-6-loai-cua-doc.mp4" data-poster-doc="assets/img/trang-chu/6-loai-cua-doc.jpg"
         data-ngang="assets/video/trang-chu-6-loai-cua-ngang.mp4" data-poster-ngang="assets/img/trang-chu/6-loai-cua-ngang.jpg"
         aria-label="Hoạt hình 6 loại cửa và ký hiệu trên bản vẽ mặt bằng: cửa mở quay, cửa 2 cánh, cửa lùa, cửa xếp, cửa âm tường, cửa xoay trục"></video>

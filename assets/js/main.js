@@ -111,10 +111,15 @@
       if (hv.dataset.dang === src) return;
       hv.dataset.dang = src;
       hv.poster = doc ? hv.dataset.posterDoc : hv.dataset.posterNgang;
+      if (!daTai) return;          // trước khi trang tải xong chỉ đổi ảnh bìa, chưa tải video
+      hv.preload = 'auto';
       hv.src = src;
       hv.play().catch(() => {});
     };
+    // Ảnh bìa hiện ngay; video tải sau khi trang đã hiện xong để trang mở nhanh trên 4G
+    let daTai = document.readyState === 'complete';
     chon();
+    if (!daTai) window.addEventListener('load', () => { daTai = true; hv.dataset.dang = ''; chon(); }, { once: true });
     let hen;
     window.addEventListener('resize', () => { clearTimeout(hen); hen = setTimeout(chon, 250); });
     // Phát hết thì quay lại giây 3,2 (lúc mọi cửa đã hiện và đang đóng) để lặp liền mạch, không chạy lại phần mở đầu
