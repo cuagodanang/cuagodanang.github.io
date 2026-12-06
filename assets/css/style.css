@@ -559,6 +559,12 @@ main figure.card { border-radius: 0; overflow: visible; transform: none; } /* ch
 .breadcrumb { font-size: 13px; color: var(--xam-70); }
 .breadcrumb a:hover { color: var(--dat-nung); }
 
+/* Bài tay nắm: ảnh thật cắt khung ngang, bản vẽ có viền */
+.article figure.anh-cat img { aspect-ratio: 4 / 3; object-fit: cover; }
+.article figure.ban-ve { border: 1px solid var(--xam-15); border-radius: var(--r-md); margin-top: 20px; }
+.article figure.ban-ve img { display: block; }
+.article figure.ban-ve figcaption { margin: 0; padding: 10px 14px 12px; border-top: 1px solid var(--xam-15); }
+
 /* ── Hero video "6 loại cửa" (trang chủ) ─────────── */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .hero--video { background: var(--giay-moc); color: var(--muc-tau); min-height: 0; }
