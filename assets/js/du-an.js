@@ -17,6 +17,9 @@ window.CATS = {
 
 window.PROJECTS = [
   // ── Cửa gỗ — ảnh thi công thực tế (album Google Photos "CỬA GỖ") ──
+  { id: 'cua-cau-thang-teak-anh-danh', name: 'Cửa và cầu thang gỗ Teak nhà anh Danh', cat: 'cua-go', loc: 'Ngũ Hành Sơn, Đà Nẵng', year: 2026, img: T + 'teak-anh-danh-1.jpg', focus: '60% 50%',
+    gallery: [T + 'teak-anh-danh-1.jpg', T + 'teak-anh-danh-2.jpg', T + 'teak-anh-danh-3.jpg', T + 'teak-anh-danh-4.jpg', T + 'teak-anh-danh-5.jpg', T + 'teak-anh-danh-6.jpg'],
+    scope: 'Cửa chính xoay trục gỗ Teak soi rãnh đứng, bản lề sàn Imundex, vách kính cường lực 10mm khung gỗ Teak; tay vịn cầu thang gỗ Teak, lan can sắt sơn đen' },
   { id: 'cua-teak-chi-noi-khac-van', name: 'Cửa gỗ Teak chỉ nổi khắc vân sóng', cat: 'cua-go', loc: 'Đà Nẵng', year: 2026, img: T + 'teak-chi-noi-1.jpg', focus: '60% 50%',
     gallery: [T + 'teak-chi-noi-1.jpg', T + 'teak-chi-noi-2.jpg', T + 'teak-chi-noi-3.jpg', T + 'teak-chi-noi-4.jpg'],
     scope: 'Cửa chính một cánh khổ lớn gỗ Teak, chỉ nổi xếp nhiều lớp thành khung chữ L lệch tâm, mảng điểm nhấn khắc vân sóng nhiều hướng, giữ nguyên vân và mắt gỗ tự nhiên, sơn bóng mờ' },
